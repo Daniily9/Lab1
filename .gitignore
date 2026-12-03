@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+
+# Build
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
